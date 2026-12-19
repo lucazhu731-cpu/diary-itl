@@ -84,6 +84,12 @@ def reg():
     return render_template('registration.html')
 
 
+# Pagina "Chi sono"
+@app.route('/chi-sono')
+def chi_sono():
+    return render_template('about.html')
+
+
 # Uscire dall'account
 @app.route('/logout')
 def logout():
