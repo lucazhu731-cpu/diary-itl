@@ -15,14 +15,14 @@
     <img src="../static/img/logo.svg" alt="logo" width="30" height="30">
     <ul class="main-list">
         <li class="list__item">
-          <a href="">
+          <a href="/logout">
             <img src="../static/img/login.svg" alt="login" width="20" height="20">
           </a>
     </ul>
   </header>
   <main>
     {% block content %}
-    <h1 class="main__title">My entries</h1>
+    <h1 class="main__title">Le mie voci</h1>
     <ul class="cards-list">
       {% for el in cards%}
       <li class="card">
