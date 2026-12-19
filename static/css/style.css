@@ -294,3 +294,92 @@ ul {
 .login__link:hover {
     color: rgba(244, 132, 95, 1);
 }
+
+/* Pulsante e pagina "Chi sono" */
+.header__about {
+    display: block;
+    border: 1px solid rgba(244, 132, 95, 1);
+    border-radius: 10px;
+    padding: 8px 16px;
+    color: rgba(244, 132, 95, 1);
+    text-align: center;
+    font-weight: 700;
+}
+
+.header__about:hover {
+    color: #FFF4E6;
+    background: rgba(244, 132, 95, 1);
+}
+
+.header__about:hover .tr {
+    color: #FFF4E6;
+}
+
+.tr {
+    display: block;
+    font-size: 12px;
+    font-weight: 400;
+    color: #FFD166;
+    margin-top: 2px;
+}
+
+.tr--title {
+    font-size: 18px;
+    margin: -50px 0 30px;
+    text-align: center;
+}
+
+.tr--block {
+    margin-top: 14px;
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.about-card {
+    max-width: 800px;
+    margin: 0 auto 50px;
+    gap: 10px;
+}
+
+.about-card__title {
+    margin-bottom: 60px;
+}
+
+.about-card__name {
+    margin-top: 20px;
+    color: rgba(244, 132, 95, 1);
+    font-size: 30px;
+}
+
+.about-card__text {
+    margin: 30px 0;
+    line-height: 26px;
+}
+
+.about-card__links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.about-card__mail {
+    margin-top: 20px;
+    color: #FFD166;
+}
+
+.flags {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.flag {
+    border-radius: 6px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 700px) {
+    .login, .form__card { width: 85%; }
+    .main__block { padding: 30px 20px; }
+}
